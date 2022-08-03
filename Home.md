@@ -4,6 +4,8 @@ This repository is associated with an Azure learning module aimed at providing i
 
 Associated an Azure Function App. Testing updated response.
 
+Revision posted. Updated Azure Function to accept secret key Hash from GitHub Gollum webhook.
+
 August 03, 2022 10:52 AM.
 George "High Proof" Kelly
 
@@ -12,3 +14,6 @@ George "GK" Kelly
 
 Updated 03, 2022 12:53 PM
 George "GK" Kelly
+
+Updated 03, 2022 1:07 PM
+George "High Proof" Kelly
